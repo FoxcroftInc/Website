@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Greater Boston Properties | Foxcroft Inc.</title>
-  <meta name="description" content="Foxcroft Inc. residential, office, and retail properties across Greater Boston and surrounding communities." />
+  <meta name="description" content="Foxcroft Inc. residential, office, retail, and industrial properties across Greater Boston and surrounding communities." />
   <link rel="canonical" href="https://www.foxcroftinc.com/boston.html" />
   <link rel="icon" type="image/png" href="favicon-white-512.png" />
 
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Foxcroft Inc." />
   <meta property="og:title" content="Greater Boston Properties | Foxcroft Inc." />
-  <meta property="og:description" content="Residential, office, and retail properties across Boston, the South Shore, and Greater Boston, managed and owned by Foxcroft." />
+  <meta property="og:description" content="Residential, office, retail, and industrial properties across Boston, the South Shore, and Greater Boston, managed and owned by Foxcroft." />
   <meta property="og:url" content="https://www.foxcroftinc.com/boston.html" />
   <meta property="og:image" content="https://www.foxcroftinc.com/FC-OG-v2.png" />
   <meta property="og:image:width" content="1200" />
@@ -238,6 +238,8 @@
        driven by the scroll parallax (--pY), so transitioning it would lag the parallax */
     .prop-card__img img { position: absolute; left: 0; top: -4%; width: 100%; height: 108%; object-fit: cover; transform: translate3d(0, var(--pY, 0px), 0); scale: 1; transition: filter 1s var(--ease), scale .7s var(--ease); }
     .prop-card:hover .prop-card__img img, .prop-card:focus-visible .prop-card__img img { filter: brightness(1.05); scale: 1.06; }
+    .prop-card__img--uncropped { aspect-ratio: auto; }
+    .prop-card .prop-card__img--uncropped img { display: block; position: static; height: auto; transform: none; scale: 1; }
     /* two-photo click-through (only on cards flagged .prop-card--carousel) */
     .prop-card--carousel .prop-card__img img { opacity: 0; transition: filter 1s var(--ease), scale .7s var(--ease), opacity .5s var(--ease); }
     .prop-card--carousel .prop-card__img img.is-active { opacity: 1; }
@@ -371,6 +373,7 @@
                 <a href="boston.html#brockton">Brockton</a>
                 <a href="boston.html#easton">Easton</a>
                 <a href="boston.html#northborough">Northborough</a>
+                <a href="boston.html#pembroke">Pembroke</a>
               </div>
               <div class="dd-col">
                 <a class="dd-state" href="new-hampshire.html">New Hampshire</a>
@@ -417,7 +420,7 @@
     <div class="wrap page-hero__inner">
       <span class="eyebrow">Massachusetts</span>
       <h1>Massachusetts Properties</h1>
-      <p>Residential, office, and retail spaces across Boston, Quincy, Hingham, Kingston, Brockton, Easton, Northborough, and Watertown.</p>
+      <p>Residential, office, retail, and industrial spaces across Greater Boston and the South Shore.</p>
     </div>
   </section>
 
@@ -427,7 +430,7 @@
       <div class="section-head">
         <span class="eyebrow">Our Portfolio</span>
         <h2>Properties Across Massachusetts</h2>
-        <p>Well-located residential, office, and retail properties owned and managed by Foxcroft. Jump to a community below.</p>
+        <p>Explore properties owned and managed by Foxcroft. Jump to a community below.</p>
       </div>
 
       <nav class="town-nav" aria-label="Jump to a community">
@@ -439,6 +442,7 @@
         <a href="#brockton">Brockton</a>
         <a href="#easton">Easton</a>
         <a href="#northborough">Northborough</a>
+        <a href="#pembroke">Pembroke</a>
       </nav>
 
       <!-- ===== Boston ===== -->
@@ -724,6 +728,26 @@
             </div>
           </a>
 
+        </div>
+      </div>
+
+      <div class="town-block" id="pembroke">
+        <div class="town-head">
+          <span class="eyebrow">Massachusetts</span>
+          <h2>Pembroke</h2>
+        </div>
+        <div class="prop-grid">
+          <a href="index.html#contact" class="prop-card">
+            <div class="prop-card__img prop-card__img--uncropped">
+              <img src="property-images/299-oak-pembroke-aerial.webp" alt="Aerial view of 299 Oak Street in Pembroke with the property boundary outlined in white" width="650" height="469" loading="lazy" decoding="async" />
+            </div>
+            <div class="prop-card__body">
+              <span class="prop-card__loc">Pembroke, MA 02359</span>
+              <h3>299 Oak Street</h3>
+              <p>Unique industrial complex with coveted Route 3 frontage.</p>
+              <span class="prop-card__cta">Inquire</span>
+            </div>
+          </a>
         </div>
       </div>
 

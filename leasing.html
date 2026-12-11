@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Leasing &amp; Availability | Foxcroft Inc.</title>
-  <meta name="description" content="Available retail, office, and residential spaces for lease from Foxcroft Inc. across Greater Boston, New Hampshire, and Georgia." />
+  <meta name="description" content="Available retail, office, residential, and industrial spaces for lease from Foxcroft Inc. across Greater Boston, New Hampshire, and Georgia." />
   <link rel="canonical" href="https://www.foxcroftinc.com/leasing.html" />
   <link rel="icon" type="image/png" href="favicon-white-512.png" />
 
@@ -209,6 +209,8 @@
        driven by the scroll parallax (--pY), so transitioning it would lag the parallax */
     .prop-card__img img { position: absolute; left: 0; top: -4%; width: 100%; height: 108%; object-fit: cover; transform: translate3d(0, var(--pY, 0px), 0); scale: 1; transition: filter 1s var(--ease), scale .7s var(--ease); }
     .prop-card:hover .prop-card__img img, .prop-card:focus-visible .prop-card__img img { filter: brightness(1.05); scale: 1.06; }
+    .prop-card__img--uncropped { aspect-ratio: auto; }
+    .prop-card .prop-card__img--uncropped img { display: block; position: static; height: auto; transform: none; scale: 1; }
     .prop-card__body { padding: 28px 30px 32px; flex: 1; display: flex; flex-direction: column; }
     .prop-card__loc { font-size: 10.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--taupe); margin-bottom: 8px; }
     .prop-card__body h3 { font-size: 22px; margin-bottom: 10px; }
@@ -331,6 +333,7 @@
                 <a href="boston.html#brockton">Brockton</a>
                 <a href="boston.html#easton">Easton</a>
                 <a href="boston.html#northborough">Northborough</a>
+                <a href="boston.html#pembroke">Pembroke</a>
               </div>
               <div class="dd-col">
                 <a class="dd-state" href="new-hampshire.html">New Hampshire</a>
@@ -377,7 +380,7 @@
     <div class="wrap page-hero__inner">
       <span class="eyebrow">Leasing</span>
       <h1>Available Spaces</h1>
-      <p>Retail, office, and residential spaces currently available across the Foxcroft portfolio. Lease directly with the owner. No middlemen.</p>
+      <p>Retail, office, residential, and industrial spaces currently available across the Foxcroft portfolio. Lease directly with the owner. No middlemen.</p>
     </div>
   </section>
 
@@ -402,6 +405,7 @@
             <option value="retail">Retail</option>
             <option value="office">Office</option>
             <option value="residential">Residential / Apartments</option>
+            <option value="industrial">Industrial</option>
           </select>
         </div>
         <div class="lease-filter">
@@ -442,6 +446,21 @@
             <p>Historical building being redeveloped in the heart of Hingham center, with space available for a dental practice and private offices.</p>
             <div class="prop-card__tags">
               <span class="prop-card__tag">Office &amp; Retail Available</span>
+            </div>
+            <span class="prop-card__cta">Inquire</span>
+          </div>
+        </a>
+
+        <a href="index.html#contact" class="prop-card" data-city="Pembroke, MA" data-type="industrial" data-sqft="12300">
+          <div class="prop-card__img prop-card__img--uncropped">
+            <img src="property-images/299-oak-pembroke-aerial.webp" alt="Aerial view of 299 Oak Street in Pembroke with the property boundary outlined in white" width="650" height="469" loading="lazy" decoding="async" />
+          </div>
+          <div class="prop-card__body">
+            <span class="prop-card__loc">Pembroke, MA 02359</span>
+            <h3>299 Oak Street</h3>
+            <p>With coveted Route 3 frontage, this Pembroke industrial complex offers 4.5 acres of Business-B land and 12,300 square feet of building space for lease.</p>
+            <div class="prop-card__tags">
+              <span class="prop-card__tag">Industrial</span>
             </div>
             <span class="prop-card__cta">Inquire</span>
           </div>
